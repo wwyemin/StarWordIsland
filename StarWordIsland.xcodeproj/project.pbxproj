@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1383A914586E09D47DC30004 /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5F30D7C409F9FE8217A2569 /* SpeechManager.swift */; };
+		156A17FA582F94FE1A110D62 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E51FE5CF70F12FA8B85DC72 /* ProgressModels.swift */; };
+		1C86857859BC27B55ED9AAB3 /* FlashcardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4624AD3BF83BD406D2C56C56 /* FlashcardView.swift */; };
+		1D8FBD607777CDFDB030791F /* UnitHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3E6290C2388BE36878F04A /* UnitHubView.swift */; };
+		22AD91D75D98759727DC9300 /* VocabularyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCCA7A9001B7EB8D2B35DDC /* VocabularyRepository.swift */; };
+		246075766AFB5A034C40D368 /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2A037A64FC65CC03B605F24 /* ConfettiView.swift */; };
+		3497E880DC4BA7BC94FA958C /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55FF8437B3785E4A0770FBBA /* MainTabView.swift */; };
+		536C1F7229F32371F19E0950 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F5711A4F8FE991CF76A72175 /* Assets.xcassets */; };
+		5678A33C615004D9F8159525 /* en_word_list_4_last.json in Resources */ = {isa = PBXBuildFile; fileRef = D26E19F5AC465E054EED7D6B /* en_word_list_4_last.json */; };
+		709721934F73776D48F21C16 /* WordbookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76EB28F894F8A63002BA58E9 /* WordbookView.swift */; };
+		85B352B2A67D04FF5A8923D9 /* SoundEffectManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2738DDB05C5E362E677EF45B /* SoundEffectManager.swift */; };
+		904E1E6C018830B7611CEF15 /* StarChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A620973791C20C28B5B2568C /* StarChallengeView.swift */; };
+		B2519A15683FC6DCEAE7C1FD /* VocabularyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EB941F8654B0AE163686B0D /* VocabularyModels.swift */; };
+		BAFC05759F4396A45EE094A4 /* SpellingGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9141578144907B96ECD94E79 /* SpellingGameView.swift */; };
+		BE2E838F31D20FC055B0C855 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21067E466F2935571166C5B6 /* AppStore.swift */; };
+		C3BF9F241FEF68C624EA1704 /* StarWordIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457CF09DB7A8F3D9793FCAC2 /* StarWordIslandApp.swift */; };
+		CB46199FF417489212814A90 /* GameResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF97012E5DAE84381AC10D72 /* GameResultOverlay.swift */; };
+		CF70335D85D663F6A1107FDE /* PetCompanionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F9BE5BC21D42839F8AD313 /* PetCompanionView.swift */; };
+		DBCDEE2C496F910EA510365B /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F38740233F4A3654B548D7 /* AppTheme.swift */; };
+		E4C211C8660A2A50BC292F3D /* WordEnrichmentData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEC101F9021A82FDB2E75E3D /* WordEnrichmentData.swift */; };
+		E8384009C204C18F791AEDFC /* MatchingGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1892EE6E164BE8483448946 /* MatchingGameView.swift */; };
+		E8C7B14F48723C3041AEA738 /* AdventureMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871C4B0611464266F92C1B5B /* AdventureMapView.swift */; };
+		F5BD48F49ACE764938628FC2 /* BubblePopGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACFCEC4B7FF8ECDCEF331585 /* BubblePopGameView.swift */; };
+		F625C3B7AAF433B10FD639DE /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BB831C224AA21E2A593F2E0 /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		21067E466F2935571166C5B6 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		2738DDB05C5E362E677EF45B /* SoundEffectManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEffectManager.swift; sourceTree = "<group>"; };
+		3CCCA7A9001B7EB8D2B35DDC /* VocabularyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyRepository.swift; sourceTree = "<group>"; };
+		3E51FE5CF70F12FA8B85DC72 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressModels.swift; sourceTree = "<group>"; };
+		40F9BE5BC21D42839F8AD313 /* PetCompanionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCompanionView.swift; sourceTree = "<group>"; };
+		457CF09DB7A8F3D9793FCAC2 /* StarWordIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarWordIslandApp.swift; sourceTree = "<group>"; };
+		4624AD3BF83BD406D2C56C56 /* FlashcardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashcardView.swift; sourceTree = "<group>"; };
+		47F38740233F4A3654B548D7 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		4E3E6290C2388BE36878F04A /* UnitHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitHubView.swift; sourceTree = "<group>"; };
+		55FF8437B3785E4A0770FBBA /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		73AD16181FDDB7427288C6BD /* StarWordIsland.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarWordIsland.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76EB28F894F8A63002BA58E9 /* WordbookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordbookView.swift; sourceTree = "<group>"; };
+		7BB831C224AA21E2A593F2E0 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		871C4B0611464266F92C1B5B /* AdventureMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdventureMapView.swift; sourceTree = "<group>"; };
+		9141578144907B96ECD94E79 /* SpellingGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellingGameView.swift; sourceTree = "<group>"; };
+		9EB941F8654B0AE163686B0D /* VocabularyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyModels.swift; sourceTree = "<group>"; };
+		A620973791C20C28B5B2568C /* StarChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarChallengeView.swift; sourceTree = "<group>"; };
+		ACFCEC4B7FF8ECDCEF331585 /* BubblePopGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BubblePopGameView.swift; sourceTree = "<group>"; };
+		AEC101F9021A82FDB2E75E3D /* WordEnrichmentData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordEnrichmentData.swift; sourceTree = "<group>"; };
+		BAD676C6E129A504558040AC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C2A037A64FC65CC03B605F24 /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		C5F30D7C409F9FE8217A2569 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+		D1892EE6E164BE8483448946 /* MatchingGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingGameView.swift; sourceTree = "<group>"; };
+		D26E19F5AC465E054EED7D6B /* en_word_list_4_last.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = en_word_list_4_last.json; sourceTree = "<group>"; };
+		F5711A4F8FE991CF76A72175 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF97012E5DAE84381AC10D72 /* GameResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResultOverlay.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2E736DC4E22966F765AB4C91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089E1F9FDB910760DAE1D155 /* Pet */ = {
+			isa = PBXGroup;
+			children = (
+				40F9BE5BC21D42839F8AD313 /* PetCompanionView.swift */,
+			);
+			path = Pet;
+			sourceTree = "<group>";
+		};
+		0E5EA55B00962DCEB3E1F3C6 /* StarWordIsland */ = {
+			isa = PBXGroup;
+			children = (
+				BC8E6A5FDB0FEE50AF1B10E7 /* Models */,
+				FA1196890D421541891D17B1 /* Services */,
+				12EF7875862F3BB69D3F44C9 /* Theme */,
+				F867080DDDCAA8CC74A91BE2 /* Views */,
+				B642DCC00EC1A184662227C2 /* Resources */,
+				F5711A4F8FE991CF76A72175 /* Assets.xcassets */,
+				BAD676C6E129A504558040AC /* Info.plist */,
+				457CF09DB7A8F3D9793FCAC2 /* StarWordIslandApp.swift */,
+			);
+			path = StarWordIsland;
+			sourceTree = "<group>";
+		};
+		12EF7875862F3BB69D3F44C9 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				47F38740233F4A3654B548D7 /* AppTheme.swift */,
+				C2A037A64FC65CC03B605F24 /* ConfettiView.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		5C3301D8292DBACEA69EE035 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				73AD16181FDDB7427288C6BD /* StarWordIsland.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A0D07975DA02CCECF15FCAB /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				7BB831C224AA21E2A593F2E0 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		7B4878034A8D8762C7E48348 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				871C4B0611464266F92C1B5B /* AdventureMapView.swift */,
+				4E3E6290C2388BE36878F04A /* UnitHubView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		9A8B43CBE6F2BC30E9B762E7 = {
+			isa = PBXGroup;
+			children = (
+				0E5EA55B00962DCEB3E1F3C6 /* StarWordIsland */,
+				5C3301D8292DBACEA69EE035 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B642DCC00EC1A184662227C2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D26E19F5AC465E054EED7D6B /* en_word_list_4_last.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BC8E6A5FDB0FEE50AF1B10E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9EB941F8654B0AE163686B0D /* VocabularyModels.swift */,
+				AEC101F9021A82FDB2E75E3D /* WordEnrichmentData.swift */,
+				3E51FE5CF70F12FA8B85DC72 /* ProgressModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C685749717A225631F551133 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				FF97012E5DAE84381AC10D72 /* GameResultOverlay.swift */,
+				4624AD3BF83BD406D2C56C56 /* FlashcardView.swift */,
+				ACFCEC4B7FF8ECDCEF331585 /* BubblePopGameView.swift */,
+				9141578144907B96ECD94E79 /* SpellingGameView.swift */,
+				D1892EE6E164BE8483448946 /* MatchingGameView.swift */,
+				A620973791C20C28B5B2568C /* StarChallengeView.swift */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+		DAD277C3B93FE656DAE416A6 /* Wordbook */ = {
+			isa = PBXGroup;
+			children = (
+				76EB28F894F8A63002BA58E9 /* WordbookView.swift */,
+			);
+			path = Wordbook;
+			sourceTree = "<group>";
+		};
+		F867080DDDCAA8CC74A91BE2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7B4878034A8D8762C7E48348 /* Home */,
+				C685749717A225631F551133 /* Games */,
+				089E1F9FDB910760DAE1D155 /* Pet */,
+				DAD277C3B93FE656DAE416A6 /* Wordbook */,
+				7A0D07975DA02CCECF15FCAB /* Profile */,
+				55FF8437B3785E4A0770FBBA /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FA1196890D421541891D17B1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3CCCA7A9001B7EB8D2B35DDC /* VocabularyRepository.swift */,
+				C5F30D7C409F9FE8217A2569 /* SpeechManager.swift */,
+				2738DDB05C5E362E677EF45B /* SoundEffectManager.swift */,
+				21067E466F2935571166C5B6 /* AppStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A1D1B958922F39EFB59FFBA /* StarWordIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65A46987C25C5B7B2DC3BF36 /* Build configuration list for PBXNativeTarget "StarWordIsland" */;
+			buildPhases = (
+				8BB8ABC24AB723F99D4DD920 /* Sources */,
+				2E736DC4E22966F765AB4C91 /* Frameworks */,
+				01CC597ABAD15DB9D2376BE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StarWordIsland;
+			productName = StarWordIsland;
+			productReference = 73AD16181FDDB7427288C6BD /* StarWordIsland.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 622013D7995FCF45560EF4B7 /* Build configuration list for PBXProject "StarWordIsland" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 9A8B43CBE6F2BC30E9B762E7;
+			productRefGroup = 5C3301D8292DBACEA69EE035 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A1D1B958922F39EFB59FFBA /* StarWordIsland */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		01CC597ABAD15DB9D2376BE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				536C1F7229F32371F19E0950 /* Assets.xcassets in Resources */,
+				5678A33C615004D9F8159525 /* en_word_list_4_last.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8BB8ABC24AB723F99D4DD920 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3BF9F241FEF68C624EA1704 /* StarWordIslandApp.swift in Sources */,
+				B2519A15683FC6DCEAE7C1FD /* VocabularyModels.swift in Sources */,
+				E4C211C8660A2A50BC292F3D /* WordEnrichmentData.swift in Sources */,
+				156A17FA582F94FE1A110D62 /* ProgressModels.swift in Sources */,
+				22AD91D75D98759727DC9300 /* VocabularyRepository.swift in Sources */,
+				1383A914586E09D47DC30004 /* SpeechManager.swift in Sources */,
+				85B352B2A67D04FF5A8923D9 /* SoundEffectManager.swift in Sources */,
+				BE2E838F31D20FC055B0C855 /* AppStore.swift in Sources */,
+				DBCDEE2C496F910EA510365B /* AppTheme.swift in Sources */,
+				246075766AFB5A034C40D368 /* ConfettiView.swift in Sources */,
+				3497E880DC4BA7BC94FA958C /* MainTabView.swift in Sources */,
+				E8C7B14F48723C3041AEA738 /* AdventureMapView.swift in Sources */,
+				1D8FBD607777CDFDB030791F /* UnitHubView.swift in Sources */,
+				CB46199FF417489212814A90 /* GameResultOverlay.swift in Sources */,
+				1C86857859BC27B55ED9AAB3 /* FlashcardView.swift in Sources */,
+				F5BD48F49ACE764938628FC2 /* BubblePopGameView.swift in Sources */,
+				BAFC05759F4396A45EE094A4 /* SpellingGameView.swift in Sources */,
+				E8384009C204C18F791AEDFC /* MatchingGameView.swift in Sources */,
+				904E1E6C018830B7611CEF15 /* StarChallengeView.swift in Sources */,
+				CF70335D85D663F6A1107FDE /* PetCompanionView.swift in Sources */,
+				709721934F73776D48F21C16 /* WordbookView.swift in Sources */,
+				F625C3B7AAF433B10FD639DE /* ProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8E292DFB9EE8E9971CDBFCB8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9CE39D1FA58E3422FA9594AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StarWordIsland/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.starwordisland.app;
+				PRODUCT_NAME = StarWordIsland;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B21FEA8B361C5074C004CF32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BF4B2DC1233899DE8D2EC672 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StarWordIsland/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.starwordisland.app;
+				PRODUCT_NAME = StarWordIsland;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		622013D7995FCF45560EF4B7 /* Build configuration list for PBXProject "StarWordIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B21FEA8B361C5074C004CF32 /* Debug */,
+				8E292DFB9EE8E9971CDBFCB8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		65A46987C25C5B7B2DC3BF36 /* Build configuration list for PBXNativeTarget "StarWordIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF4B2DC1233899DE8D2EC672 /* Debug */,
+				9CE39D1FA58E3422FA9594AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}

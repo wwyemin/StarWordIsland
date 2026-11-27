@@ -1,0 +1,218 @@
+{
+  "grade": "四年级上学期",
+  "publisher": "沪教牛津版",
+  "units": [
+    {
+      "unit": "Unit 1",
+      "words": [
+        {"word": "city", "meaning": "城市", "is_core": false, "is_star": true},
+        {"word": "building", "meaning": "建筑物；楼房", "is_core": true, "is_star": false},
+        {"word": "flat", "meaning": "公寓", "is_core": true, "is_star": false},
+        {"word": "street", "meaning": "大街；街道", "is_core": false, "is_star": true},
+        {"word": "country", "meaning": "乡村", "is_core": true, "is_star": false},
+        {"word": "farm", "meaning": "农场", "is_core": false, "is_star": true},
+        {"word": "house", "meaning": "房屋；房子", "is_core": false, "is_star": true},
+        {"word": "people", "meaning": "人；人们", "is_core": false, "is_star": true},
+        {"word": "live", "meaning": "住；居住", "is_core": false, "is_star": true},
+        {"word": "many", "meaning": "许多", "is_core": false, "is_star": true},
+        {"word": "place", "meaning": "地方", "is_core": false, "is_star": true},
+        {"word": "quiet", "meaning": "安静的", "is_core": false, "is_star": true},
+        {"word": "all kinds of", "meaning": "各种各样的", "is_core": true, "is_star": false},
+        {"word": "a lot of", "meaning": "许多", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 2",
+      "words": [
+        {"word": "eagle", "meaning": "老鹰", "is_core": true, "is_star": false},
+        {"word": "owl", "meaning": "猫头鹰", "is_core": true, "is_star": false},
+        {"word": "honeybee", "meaning": "蜜蜂", "is_core": true, "is_star": false},
+        {"word": "nest", "meaning": "巢穴", "is_core": true, "is_star": false},
+        {"word": "their", "meaning": "他们的；她们的；它们的", "is_core": false, "is_star": true},
+        {"word": "tree hole", "meaning": "树洞", "is_core": true, "is_star": false},
+        {"word": "safe", "meaning": "安全的", "is_core": false, "is_star": true},
+        {"word": "there", "meaning": "那里；在那里", "is_core": false, "is_star": true},
+        {"word": "snake", "meaning": "蛇", "is_core": true, "is_star": false},
+        {"word": "hive", "meaning": "蜂巢", "is_core": true, "is_star": false},
+        {"word": "under", "meaning": "在……下面；小于；少于", "is_core": false, "is_star": true},
+        {"word": "at night", "meaning": "晚上", "is_core": true, "is_star": false},
+        {"word": "make honey", "meaning": "酿蜜", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 3",
+      "words": [
+        {"word": "plus", "meaning": "加；加号", "is_core": true, "is_star": false},
+        {"word": "equal", "meaning": "等于", "is_core": true, "is_star": false},
+        {"word": "answer", "meaning": "答案；回答", "is_core": false, "is_star": true},
+        {"word": "minus", "meaning": "减；减号", "is_core": true, "is_star": false},
+        {"word": "odd numbers", "meaning": "奇数", "is_core": true, "is_star": false},
+        {"word": "even numbers", "meaning": "偶数", "is_core": true, "is_star": false},
+        {"word": "use", "meaning": "使用", "is_core": false, "is_star": true},
+        {"word": "help", "meaning": "帮助", "is_core": false, "is_star": true},
+        {"word": "count", "meaning": "(按顺序) 数数", "is_core": true, "is_star": false},
+        {"word": "thing", "meaning": "东西；事物", "is_core": true, "is_star": false},
+        {"word": "say", "meaning": "说", "is_core": false, "is_star": true},
+        {"word": "every day", "meaning": "每天", "is_core": true, "is_star": false},
+        {"word": "how many", "meaning": "(用于问数量) 多少", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 4",
+      "words": [
+        {"word": "supermarket", "meaning": "超市", "is_core": false, "is_star": true},
+        {"word": "a bag of rice", "meaning": "一袋米", "is_core": true, "is_star": false},
+        {"word": "a box of eggs", "meaning": "一盒鸡蛋", "is_core": true, "is_star": false},
+        {"word": "a bottle of juice", "meaning": "一瓶果汁", "is_core": true, "is_star": false},
+        {"word": "buy", "meaning": "购买", "is_core": false, "is_star": true},
+        {"word": "sell", "meaning": "出售", "is_core": false, "is_star": true},
+        {"word": "need", "meaning": "需要", "is_core": true, "is_star": false},
+        {"word": "shopping list", "meaning": "购物单", "is_core": true, "is_star": false},
+        {"word": "each", "meaning": "每个", "is_core": true, "is_star": false},
+        {"word": "team", "meaning": "队；组", "is_core": true, "is_star": false},
+        {"word": "faster", "meaning": "更快的", "is_core": true, "is_star": false},
+        {"word": "candy", "meaning": "糖果；巧克力", "is_core": false, "is_star": true},
+        {"word": "bread", "meaning": "面包", "is_core": false, "is_star": true},
+        {"word": "win", "meaning": "获胜", "is_core": false, "is_star": true},
+        {"word": "still", "meaning": "还；仍然", "is_core": true, "is_star": false},
+        {"word": "share", "meaning": "分享", "is_core": false, "is_star": true},
+        {"word": "water", "meaning": "水；给……浇水", "is_core": false, "is_star": true},
+        {"word": "how much", "meaning": "多少钱；多少", "is_core": true, "is_star": false},
+        {"word": "a bar of chocolate", "meaning": "一块巧克力", "is_core": true, "is_star": false},
+        {"word": "Here they are.", "meaning": "它们在这里。", "is_core": true, "is_star": false},
+        {"word": "All right.", "meaning": "好的。", "is_core": true, "is_star": false},
+        {"word": "What would you like?", "meaning": "你想要什么？", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 5",
+      "words": [
+        {"word": "spring", "meaning": "春天", "is_core": false, "is_star": true},
+        {"word": "warm", "meaning": "温暖的", "is_core": false, "is_star": true},
+        {"word": "summer", "meaning": "夏天", "is_core": false, "is_star": true},
+        {"word": "hot", "meaning": "炎热的", "is_core": false, "is_star": true},
+        {"word": "autumn", "meaning": "秋天", "is_core": false, "is_star": true},
+        {"word": "cool", "meaning": "凉爽的", "is_core": false, "is_star": true},
+        {"word": "winter", "meaning": "冬天", "is_core": false, "is_star": true},
+        {"word": "cold", "meaning": "寒冷的", "is_core": false, "is_star": true},
+        {"word": "parent", "meaning": "父亲（或母亲）", "is_core": false, "is_star": true},
+        {"word": "season", "meaning": "季节", "is_core": false, "is_star": true},
+        {"word": "year", "meaning": "年", "is_core": false, "is_star": true},
+        {"word": "grow", "meaning": "(使) 生长", "is_core": true, "is_star": false},
+        {"word": "get", "meaning": "变得", "is_core": false, "is_star": true},
+        {"word": "usually", "meaning": "通常", "is_core": true, "is_star": false},
+        {"word": "after", "meaning": "在……之后", "is_core": false, "is_star": true},
+        {"word": "fall", "meaning": "落下", "is_core": true, "is_star": false},
+        {"word": "turn", "meaning": "(使) 变成", "is_core": false, "is_star": true},
+        {"word": "often", "meaning": "经常", "is_core": false, "is_star": true},
+        {"word": "snow", "meaning": "下雪；雪", "is_core": false, "is_star": true},
+        {"word": "then", "meaning": "然后", "is_core": false, "is_star": true},
+        {"word": "begin", "meaning": "开始", "is_core": false, "is_star": true}
+      ]
+    },
+    {
+      "unit": "Unit 6",
+      "words": [
+        {"word": "flower", "meaning": "花", "is_core": false, "is_star": true},
+        {"word": "fruit", "meaning": "果实；水果", "is_core": false, "is_star": true},
+        {"word": "leaf", "meaning": "叶子", "is_core": true, "is_star": false},
+        {"word": "soil", "meaning": "土壤", "is_core": true, "is_star": false},
+        {"word": "sunflower", "meaning": "向日葵", "is_core": true, "is_star": false},
+        {"word": "seed", "meaning": "种子", "is_core": true, "is_star": false},
+        {"word": "put", "meaning": "放", "is_core": false, "is_star": true},
+        {"word": "plant", "meaning": "植物", "is_core": false, "is_star": true},
+        {"word": "root", "meaning": "根", "is_core": true, "is_star": false},
+        {"word": "tall", "meaning": "高的", "is_core": false, "is_star": true},
+        {"word": "round", "meaning": "圆形的", "is_core": true, "is_star": false},
+        {"word": "oil", "meaning": "食用油", "is_core": true, "is_star": false},
+        {"word": "amazing", "meaning": "令人惊叹的", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 7",
+      "words": [
+        {"word": "green light", "meaning": "绿灯", "is_core": true, "is_star": false},
+        {"word": "red light", "meaning": "红灯", "is_core": true, "is_star": false},
+        {"word": "wait", "meaning": "等待", "is_core": false, "is_star": true},
+        {"word": "cross", "meaning": "穿越", "is_core": true, "is_star": false},
+        {"word": "Mr", "meaning": "先生", "is_core": false, "is_star": true},
+        {"word": "way", "meaning": "路线；道路", "is_core": false, "is_star": true},
+        {"word": "road", "meaning": "路；马路", "is_core": true, "is_star": false},
+        {"word": "should", "meaning": "应该", "is_core": false, "is_star": true},
+        {"word": "first", "meaning": "首先", "is_core": true, "is_star": false},
+        {"word": "left", "meaning": "左边", "is_core": false, "is_star": true},
+        {"word": "car", "meaning": "小汽车", "is_core": false, "is_star": true},
+        {"word": "right", "meaning": "右边", "is_core": false, "is_star": true},
+        {"word": "skate", "meaning": "滑 (滑板)", "is_core": true, "is_star": false},
+        {"word": "sorry", "meaning": "对不起", "is_core": false, "is_star": true},
+        {"word": "kid", "meaning": "小孩；孩子", "is_core": false, "is_star": true},
+        {"word": "late", "meaning": "迟到", "is_core": false, "is_star": true},
+        {"word": "Good job!", "meaning": "做得好！", "is_core": true, "is_star": false},
+        {"word": "Hurry up!", "meaning": "快点！", "is_core": true, "is_star": false}
+      ]
+    },
+    {
+      "unit": "Unit 8",
+      "words": [
+        {"word": "go shopping", "meaning": "购物", "is_core": true, "is_star": false},
+        {"word": "go for a walk", "meaning": "去散步", "is_core": true, "is_star": false},
+        {"word": "use the internet", "meaning": "使用互联网", "is_core": true, "is_star": false},
+        {"word": "do exercise", "meaning": "锻炼", "is_core": true, "is_star": false},
+        {"word": "do housework", "meaning": "做家务", "is_core": true, "is_star": false},
+        {"word": "do gardening", "meaning": "做园艺", "is_core": true, "is_star": false},
+        {"word": "grandparent", "meaning": "祖父（母）；外祖父（母）", "is_core": true, "is_star": false},
+        {"word": "week", "meaning": "星期；周", "is_core": false, "is_star": true},
+        {"word": "work", "meaning": "工作", "is_core": false, "is_star": true},
+        {"word": "always", "meaning": "总是", "is_core": false, "is_star": true},
+        {"word": "vlog", "meaning": "视频博客", "is_core": true, "is_star": false},
+        {"word": "watch", "meaning": "看；观看", "is_core": false, "is_star": true},
+        {"word": "do tai chi", "meaning": "打太极拳", "is_core": true, "is_star": false},
+        {"word": "tidy up", "meaning": "收拾；整理", "is_core": true, "is_star": false}
+      ]
+    }
+  ],
+  "appendix": {
+    "proper_nouns": [
+      {"word": "Shenzhen", "meaning": "深圳"},
+      {"word": "Star Village", "meaning": "星星村"},
+      {"word": "Green Farm", "meaning": "绿色农场"},
+      {"word": "New York", "meaning": "纽约市"},
+      {"word": "Singapore", "meaning": "新加坡市"},
+      {"word": "the Double Ninth Festival", "meaning": "重阳节"}
+    ],
+    "months": [
+      {"word": "January", "meaning": "一月"}, {"word": "February", "meaning": "二月"},
+      {"word": "March", "meaning": "三月"}, {"word": "April", "meaning": "四月"},
+      {"word": "May", "meaning": "五月"}, {"word": "June", "meaning": "六月"},
+      {"word": "July", "meaning": "七月"}, {"word": "August", "meaning": "八月"},
+      {"word": "September", "meaning": "九月"}, {"word": "October", "meaning": "十月"},
+      {"word": "November", "meaning": "十一月"}, {"word": "December", "meaning": "十二月"}
+    ],
+    "cardinal_numbers": [
+      {"word": "one", "meaning": "一"}, {"word": "two", "meaning": "二"}, {"word": "three", "meaning": "三"},
+      {"word": "four", "meaning": "四"}, {"word": "five", "meaning": "五"}, {"word": "six", "meaning": "六"},
+      {"word": "seven", "meaning": "七"}, {"word": "eight", "meaning": "八"}, {"word": "nine", "meaning": "九"},
+      {"word": "ten", "meaning": "十"}, {"word": "eleven", "meaning": "十一"}, {"word": "twelve", "meaning": "十二"},
+      {"word": "thirteen", "meaning": "十三"}, {"word": "fourteen", "meaning": "十四"}, {"word": "fifteen", "meaning": "十五"},
+      {"word": "sixteen", "meaning": "十六"}, {"word": "seventeen", "meaning": "十七"}, {"word": "eighteen", "meaning": "十八"},
+      {"word": "nineteen", "meaning": "十九"}, {"word": "twenty", "meaning": "二十"}, {"word": "twenty-one", "meaning": "二十一"},
+      {"word": "twenty-two", "meaning": "二十二"}, {"word": "twenty-three", "meaning": "二十三"}, {"word": "thirty", "meaning": "三十"},
+      {"word": "forty", "meaning": "四十"}, {"word": "fifty", "meaning": "五十"}, {"word": "sixty", "meaning": "六十"},
+      {"word": "seventy", "meaning": "七十"}, {"word": "eighty", "meaning": "八十"}, {"word": "ninety", "meaning": "九十"},
+      {"word": "one hundred", "meaning": "一百"}
+    ],
+    "ordinal_numbers": [
+      {"word": "first", "meaning": "第一"}, {"word": "second", "meaning": "第二"}, {"word": "third", "meaning": "第三"},
+      {"word": "fourth", "meaning": "第四"}, {"word": "fifth", "meaning": "第五"}, {"word": "sixth", "meaning": "第六"},
+      {"word": "seventh", "meaning": "第七"}, {"word": "eighth", "meaning": "第八"}, {"word": "ninth", "meaning": "第九"},
+      {"word": "tenth", "meaning": "第十"}, {"word": "eleventh", "meaning": "第十一"}, {"word": "twelfth", "meaning": "第十二"},
+      {"word": "thirteenth", "meaning": "第十三"}, {"word": "fourteenth", "meaning": "第十四"}, {"word": "fifteenth", "meaning": "第十五"},
+      {"word": "sixteenth", "meaning": "第十六"}, {"word": "seventeenth", "meaning": "第十七"}, {"word": "eighteenth", "meaning": "第十八"},
+      {"word": "nineteenth", "meaning": "第十九"}, {"word": "twentieth", "meaning": "第二十"}, {"word": "twenty-first", "meaning": "第二十一"},
+      {"word": "twenty-second", "meaning": "第二十二"}, {"word": "twenty-third", "meaning": "第二十三"}, {"word": "twenty-fourth", "meaning": "第二十四"},
+      {"word": "twenty-fifth", "meaning": "第二十五"}, {"word": "twenty-sixth", "meaning": "第二十六"}, {"word": "twenty-seventh", "meaning": "第二十七"},
+      {"word": "twenty-eighth", "meaning": "第二十八"}, {"word": "twenty-ninth", "meaning": "第二十九"}, {"word": "thirtieth", "meaning": "第三十"},
+      {"word": "thirty-first", "meaning": "第三十一"}
+    ]
+  }
+}
